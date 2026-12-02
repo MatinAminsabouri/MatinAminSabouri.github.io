@@ -1,8 +1,20 @@
 {
   "source": "telegram",
-  "updated": "2026-12-01T10:40:28.458Z",
+  "updated": "2026-12-02T08:45:59.373Z",
   "channel": "KhanAcademyy",
   "posts": [
+    {
+      "id": 756,
+      "date": "2026-12-01T14:05:07.000Z",
+      "title": "میدونستید برای کامنت‌گذاری توی کد فقط TODO نداریم؟🧐",
+      "tags": [
+        "programming"
+      ],
+      "url": "https://t.me/KhanAcademyy/756",
+      "text": "میدونستید برای کامنت‌گذاری توی کد فقط TODO نداریم؟🧐\n\nیه سری contract (قرارداد) رایج دیگه هم وجود داره که دونستنشون خالی از لطف نیست.\n\nTODO — کاری که باید بعداً انجام بشه\n// TODO: Implement caching\n\nFIXME — چیزی که اشتباه پیاده‌سازی شده و باید اصلاح بشه\n// FIXME: Remove hardcoded IDs\n\nHACK — راه‌حل موقتی که فعلا کار میکنه ولی اصولی نیست\n// HACK: Temporary workaround\n\nNOTE — نکته‌ای مهم در مورد رفتار یا منطق کد\n// NOTE: This method is not thread-safe\n\nXXX — بخشی از کد که مشکوکه و نیاز به بررسی بیشتری داره\n// XXX: Review this logic\n\nاگر از VS Code استفاده میکنید اکستنشن Todo Tree هم برای پیدا کردن و مدیریت این کامنت‌ها در سطح پروژه خیلی کاربردیه.\n\nپ.ن: خود بنده جدیدا از FIXME برای غر زدن به کدهای تولید شده توسط ایجنت‌ ها استفاده میکنم 😁\n\n#programming",
+      "photos": [],
+      "lang": "fa"
+    },
     {
       "id": 755,
       "date": "2026-11-28T12:52:24.000Z",
@@ -11,7 +23,7 @@
       "url": "https://t.me/KhanAcademyy/755",
       "text": "&rlm;دن مارتل که سال‌هاست به فاندرها مشاوره می‌دهد، یک ویدیوی نه‌دقیقه‌ای منتشر کرده درباره اینکه با هوش مصنوعی در ۲۰۲۷ کجا میشه پول دربیاری.\n\nترجمه و دوبله توسط سرویس هوش مصنوعی سگارو عزیز انجام شده\nاولین توییت فارسیش هم مربوط بود به نوید طاهری",
       "photos": [
-        "https://cdn4.telesco.pe/file/ibeUnKHSP6G30UZi7i4zQG1PHdp1iPZfANx3SC3y99z5PoH60xv0ROKgxrvxLkEluvWHPNkkcOpintGcYfrCncoaH5NH20A2P5lWdVQ4NiYYvAsfwbGo5k5lhExKMQq3lra4rLTvNnnylcfyVSJg0O8MU7MzXhPESfie7yv_fHr8XEWb4p1fghgoriktJkso6zGPg7z9pWJp5egctS7SZY2sjNVuig2oCuwKvAHd3znBU6LgllDLPWtb_0agaqdl2bhBNzW5Ib5rV5N2gs_wpHVnB09dFnJGA6bLsdLljCVRz_G4MIQAy8pczPFikdHQx1-Ihi3kTM6qacGH1i9G6w"
+        "https://cdn4.telesco.pe/file/ul5Qc9lNeKcVpKANFE5RCNeiVBcL_MDsXAcboqInUfxOATZHS5wyOvYhCq4UQgH7btyTdbiaYfllhsqlXBw_l_9_uk3KYobYh2vBVJYA7Kk0i4xVk5ok_8wQndg05QZeYdUwLTZfU5tdadfzVbaFMeICJHybkTOjahwq7LSV93D-umM9UIX9mzy0SMHfUJqYv526efqa65JoDOMh68cXuhCQ7Fux_FgZU-aM93NEm2zOXAArlmC2UsmmlEYVzu7YVfrIG4pKFfAu2mGRxISiSVOpMBcp2JcvSjoYbk6JWBj37GUcGoWJC8krEtBI2yZ34f1L2U-Fx6uHQrMdkvAljQ"
       ],
       "lang": "fa"
     },
@@ -35,7 +47,7 @@
       "url": "https://t.me/KhanAcademyy/751",
       "text": "پیش به سوی شرکت🤝",
       "photos": [
-        "https://cdn4.telesco.pe/file/Ewrhcpwox5lbPiZTHa_oYKJYJJOOFV0AIW0QFe-5ridoF_Mnfmbh-4ZmDK3natmp08PyAvfhs8jxXVqeUeE6pO5D3eqhO9bdIK9wGpJd_76wwJ5ry7GtTTbctnCxeG8Q1LoxAb3Bgx5qV0NxnivPPzI8PHWMio7l7ZT0ZcfPX7_0pMrZu3VEPLrZT3jf2dQkh0Iu2FuwBmk5frPBMAqci_dzzcflUnlx37W1bQ3_7ejBSE8AAmrT1mN5AHjcreFZh213EjCZx6JFZfhp3mkpRx-CNbnMwO1Wib7zw0T52A9ZxY7qyb0HPpO8R1ZdGPNIasG11N7PEyllN0G3yg0POQ.jpg"
+        "https://cdn4.telesco.pe/file/g3lIf4hOt11vkcXAsKwWflsP4SohJe4hMoAn_2EgfJbnNg-Y-NjsPhzScGjW4u7LxYNsxePGgLecaRITG8SmXQtAXhoMBLIGbyqvDb-93B5I4u_xotJW-76vcJ1R5SFn7fgD2BvTkZqVtaudwwHcRFxAzieoaEwliUocS_ZpEzgXzP0OK_9rxLVsloItKWrnZXKxOy1LXD8mr6KUG6SOaGEg7LmOYs-MSMbXMNXhi4VwwbgtSYTl9v2NpJGlfXtwQ4MHRJH8LXG8pCVr4ZNMlUOJDX8C7HEa8ck0PxRxHjoQQEayna3Qj5NrqkJ73kbptkOySLakCh21WaR1UDR0hQ.jpg"
       ],
       "lang": "fa"
     },
@@ -67,7 +79,7 @@
       "url": "https://t.me/KhanAcademyy/747",
       "text": "رضایت کاربران خان آکادمی\nبنازم ✅\n\nپ.ن: فکر کنم اصلا قبل تاسیس اینجا باشه",
       "photos": [
-        "https://cdn4.telesco.pe/file/MO5he-klld00Xh9x5qJysbZtcO-jgDwVJZPJvY9iasRqxaT8RwneZ1zhk7SP17l9qKNYMgaTjuq-q3qDCgH8OkWoxybJJiruhCY7AtRCPTVGJ7bJoxBfqPdl_dMzlnSpUzKvzoXvkYz4EGqkYkhpMk_8K_trIe1-VidGNXz1DLtAymEbWP9okJ3m_sHB9wuQeLHhepDLWyOZIZ4qIVvckaud8n5iIXcDddxOTFtpD-y3vY6FTCFQ94K9iHZ20y0eq25sXZxh-itO-0Czl_wvGfI8AHtspRfBfFWkkbR56WsIYfN-aAENGGajtc2HDROc2F2AYl-AR6S8fvaqoElh8w.jpg"
+        "https://cdn4.telesco.pe/file/hHD-F5ugM7C9L8TRhuHkOjBR5BQPFkI6yLyJJWTJI9mdA1bYO94pj1ojb_4g_Rk64uhCxsAQr9gd-u2hSJ4Sv0IE17q0NXSNv6OimiNJ9O6DMjL35yqFEwwK-tabzNRfgMLQCULxf9FhTE8NwvQTBfGH9aNQm2qi4ixc0Za7f-9iY3OvQTgNRrt5SROLQJmqCl2M6TIQebwbXAxuZ5G_rLbnA64eDQodk0YqeVNHv65K-p86gsyL-UOwb9KwCyDcjyeIqZ0FVeKjlkEjkFx_6C9ZkRyaFQxpln010hLwGNooxdQC66RTnR3UV2t6tdeKwon8msGKA1bsoFRGoxGIFQ.jpg"
       ],
       "lang": "fa"
     },
@@ -79,7 +91,7 @@
       "url": "https://t.me/KhanAcademyy/746",
       "text": "وقتی همه تلاش های نافرجامت رو میبینی و بعد یه راست میری توی دل تاریکی\nو چقدر دلت میسوزه و میسوزه از همه اما و اگر هایی\nکه الان تبدیل شدند به \"نشد\"\n\nنمیشه همیشه ناراحت موند\nنمیشه هم با ناامیدی خشکید\n\nتنها کاری که میشه کرد بخشیدن و گذشتن و قبول کردنه\n\nبه قول شخص خیلی عزیزی :\nزندگی هوشمندانه یعنی با عبرت گرفتن از گذشته و استفاده بردن از زمان حال\nبه سمت آینده خردمندانه حرکت کنیم",
       "photos": [
-        "https://cdn4.telesco.pe/file/B2G4_bT2aFHgqE_BUHjWIWbHretZCLuih7mnZ0FGB0PlqD6EqpXKa7_-6pantkTF0MGw4DkE36kryNf34hadp2YcwaS0DEwgMLB1EPcXUlUH_0iIMI1m1mJsLD_asLoB63YsmSZ5HsbGC4KYjQbEt7d0Fl21lRafvW84kzrCrHQ3IB8G2SRw5N2pmhlVyfwYF7-baw4fwXQrJQkWRc7mcUoAKTB0i1PDcLpfypAF2nRPWyrNjjjEpLBVfeAJXCqoJPYG92rbrYzHeDFtqRY36L8-nRuBGXuXjAU98YT8ESJO0Ag2OzKUB7Ew0UGQBQDzdWf_WkxpUJ53s6HytzBHsA"
+        "https://cdn4.telesco.pe/file/lS2Mu-KpwOoZtAfcZD0D4kyQ5IbpZrf_FoDYVKIAbZyqgFLqRaDtuFI1ViK_Eq8A54eXn_f6_5hw9UKxIww35pvcSsc1TSS_6kviHDEBMbzIWS_vAaO2XtLZuQPtFC-lS-VIFvu-zArSrcCIaums4QT_3gi7seoIFKcTKvCu3reXXJi8kZOr94mAp-O8mV0-0HjbmvK4kBsatdt6UyWrGG24Y8DF1X_VMCcBWDpUQc1CATgT-oPrZ8Ppx3B1-I_xnp6q6oIoUOsx-hg2FGh9Iptox3qhFFSGs5NoJwAQP-JoRJponZ1c75HWZvapZ6zSJiZiFNqwH1ON2LnGyiNGoQ"
       ],
       "lang": "fa"
     },
@@ -94,7 +106,7 @@
       "url": "https://t.me/KhanAcademyy/745",
       "text": "رودمپ دات نت\nبرای سال ۲۰۲۷\n\nپ.ن: پست های اینجوری خیلی خوبن.\nمفید و جمع‌ و جور\n\nلینکدین\n\n#dotnet #roadmap",
       "photos": [
-        "https://cdn4.telesco.pe/file/M1_k5JtusVFxC2koV8-r2NvpZPlkG-i_6v6x5-kqXnFfkU2EhRNRIdPOIVZzI7uwWoNDQ-_zwssSPK5JWWU4lIBgkxTQW4ZTPxiu1bXdXXRPUa9NS_ZgKvER3f8a9EWA9UqioPMrO9hkljQFgY81Gn9krVKjhDH8tyKq26tJ1JqvA4hDbg3HjRraVupNbw4mJhWbmS93YejgYWBKOG7Nn0eLJNzaZjBuBFxpO88IfMZrhli_IEcuq7Bqc6vyQeWKLUgyLUOfcXH5T8e717jJ6c3joM1Q5NVFHhgtEzRkB-XgRT6qb-UOgmDhAIiS9Et4q3KWKYL4HWdI1ND_NuKkJw.jpg"
+        "https://cdn4.telesco.pe/file/TSQdBYUlw8gr71oI8aPuhy3F1QmodApaSx5HrnP7VYlqliISxKvq_MHsXOicMGl_M17sgBsWPg5wb2xTP6XGaus2VnGptvL_Dq_RwsyKa0WpF8odLGogRGO6Bf-NqRp8GKjPcYVIgcBHQMfFVfrd2FZlmtjBiI60MzXi2NWF9e5rr55qV9zrMiwBNKBR4E2_g6OqREQqksMU20h36YE7R2NZImqIqkcbI--ssJ9iP5HIG8yG30ocY2NbBgD_vwadOs7hSvvo0-CX9UbVz68VZO4zbIQWWmrrncdeY377xbV-0qicOd24JkrOZtK1V-0eBRjkDCc8tGNVDhneTslaJQ.jpg"
       ],
       "lang": "fa"
     },
@@ -106,7 +118,7 @@
       "url": "https://t.me/KhanAcademyy/744",
       "text": "💔🖤دهشتناک‌ترین و غیرقابل درک‌ترین تصویر این روزها💔🖤",
       "photos": [
-        "https://cdn4.telesco.pe/file/cLgXFO5kHjqlm_2tKIfnAgUqUM307NSfyvXxsiCjbHFTkBZKi4eUD4b_bD8xhVFDbAJy_DdhJ-3nWajpn6AYuT1jR6sg9q6HR92EK2nzD9t11BuVINWcNm87MNRTRlPeou5WwLVJqjGn3h9YGXB_yyc_xyLzlPiVe-eIt8qEX8BjprwEjoMIu1Fo_d991d0-ZXLa93FgTeEYmmAeLTVh5o6hfTrHQfqzt13y6THk_23A3TU9urXjAXeBxk_7yBqDXSO1SlJFv5STFINCNmE-JOHXkS9lVC5_pOqI4UQ5gMHPiXJTGYoenFAPolpmH8tlxBPSjlYZv8v8AkMyALYmeg.jpg"
+        "https://cdn4.telesco.pe/file/EtRdmLZHbgFOfan8IGIKULIgOXZpVc4miSkMYlcil44H0-ctEfu-GLdXA_ZQeV3ynfH_P7lXYlG8Yi1yXi-2vWslyB55rGxrENGPaElhWKy5ZnTjnM1VBZsmPISanE098QQae2SnVOoiX_Nq60PLq4_mresMu2b71pIpyEZRY4tuKxPKFuztA7-8fQpWvHEs01xYndB7qV60o4it_zcqT5MiO9VmVTmrQjkUfyGZptaGuD5o2QJwK6dNmqroQvdzgk2qCq3NgwiZNO-E3prsgYBmsMh9yQ_ICEh-r1hk0oJO5qPNVRZ5g4LrRub1FOXLMs-w0u-luRO2RZTmueCtlg.jpg"
       ],
       "lang": "fa"
     },
@@ -121,7 +133,7 @@
       "url": "https://t.me/KhanAcademyy/743",
       "text": "درس بعدی برای من یه الگوی ساده توی طراحی و توسعه محصول بود\n\nقرار نیست همیشه همه چیز رو از صفر بسازیم\n\nگاهی بهتره اول ببینیم بقیه توی حوزه های دیگه یا حتی بازارهای متفاوت چطور با مسائل مشابه روبرو شدن\n\nنمونه های موفق رو پیدا کنیم و حسابی در موردشون مطالعه کنیم\nبفهمیم چرا موفق شدن و بعد چیزی که یاد گرفتیم رو با امکانات و محدودیت ها و ارزش های خودمون ترکیب کنیم\n\nمثلا تا تیر ۱۴۰۴\nنگاه بنده به اتوماسیون بیشتر مبتنی بر Workflow بود\nیعنی یه سری مراحل و قوانین از قبل مشخص شده که کارها رو طبق همون جلو میبردن\n\nاما رفته رفته یه سوال جدی برای کل تیم شکل گرفت\n\nچطور میشه به سمت شهر هوشمند حرکت کرد؟🧐\n\nهمین سوال ساده کم کم تیم رو وارد دنیایی کرد که قبلش شناخت زیادی ازش نداشتیم\nشهر هوشمند فقط دیجیتالی کردن خدمات یا خودکار کردن چندتا فرایند نیست\nماجرا خیلی بزرگتر از این حرفاست\nاز یه جایی به بعد دیگه مسئله فقط این نبود که چطور یه کار رو سریع تر انجام بدیم\nمسئله این بود که چطور میشه با کمک داده ها و ارتباط بین سیستم های مختلف تصمیم های بهتری گرفت؟\n#نوساز  #راوین",
       "photos": [
-        "https://cdn4.telesco.pe/file/WEwRm4dJKAuj5WcK5yOylrI5p9jpQyDUm-c0njKbV07LJTRjEm4MaX-7CWinIIO0hkiOBFIiOfjbUm2rsUl-fnKpqwPS_aQJdcTgG47jZ6Ns9tn-uNsr28qIiRe9F7vyiMk7UfOETiAeBTNm_BjDivcc8nTdFgSFjzCr0rvzgtjwoT8VNTWQHUoHmpBirswxAXGdpTFXtIsaYn-wF4legOEnD6hZ1iFNpec8SwnsPueBOIFPgtIjPqG1R-q8zUoxGbA9fNvYRk0VxJN5nyRLmM8NCRKBq0LOiI6zGIuTkOVVN0gKSksPbW7a99JvVN1beIQZkwxdVk6MxOQ5XwvjLQ.jpg"
+        "https://cdn4.telesco.pe/file/HzGyb55DnRw80qNy_LGo3AqdvLFlaghI4Z173fDDv5Ih4w2TPDzVqEqxmStOR0kl_tZLnsUAypn4baa-pdFrHonZQqm167jeA3n1wWoQ9T6OSB-bOi2LHrbXZkbpQrbsQKJVMt2cb6IQYuauM01ZNoprZeuqkPaUDsJ3dt1TpqC5dCP_a3RXRrrBfLfwBcxxv4y_sjRMUEaNkNNHiqkkQ2eW-jWzkQsiYZuNkPdwjoSVf851PTLxFpXD3VADu7OwoyJCOvUXQ5BZQFcNqbuh-Hvb6xNjkQkk7TmYxizLftS2RlxIa_8sFpMR0fElGeQ072o-q9HO9KpHmnYvReKqOQ.jpg"
       ],
       "lang": "fa"
     },
@@ -133,7 +145,7 @@
       "url": "https://t.me/KhanAcademyy/742",
       "text": "باورم نمیشه\nالان این موزیک رو مهراد داده بیرون\nچقدر به موقع\n\nبیار منو بیرون ازین برزخ سرگردون",
       "photos": [
-        "https://cdn4.telesco.pe/file/O5oG9tKubecJWDvy6jetrvJDZ7tIiyFjkyhbjfaJBGg39QOio0Tm6zJnrjrpWsgGoApXmDNCKCcBBrTt2OvI0EEJORABBaOmzqbotLSsNmyekQ8oBCaLtBjE4_KBuyHGzq6AnSK184dQrUe_wzjE9gxQ68idXVlrLJmmOlJL9XJ5vxGTw0V52yNnCGU1LoqueaIlPGD_qcvtvsZHPtCxk5aQ-vM0f5bz8CW7i_nlB2cPiKpMGez3x3RE-uNfmWx5q2ggWpIh4kI5Z4F6w7jGs0E6bTLH2MY3yHWLMgfW3sGVcP4QxU5HzmbDftb0DtQ32TEjvVr3gqGUgX_KIbbtww"
+        "https://cdn4.telesco.pe/file/foWyE-NXlEblz-tpYM7Iq9lHLqWerRKBOjcVAiMgIfCwbKMzlkpFgBjZdzoEALujK7bxrFKpcmwvcMBwnl-WhoHsZKVnjJ5y7xBwmBSkqWrStEXV3VOC7wx8MOVyzECuDkbkvb8xN1icL3vpH6dFLN_7vcHJKX7QUITJj6L7qQtcSVrdfcl6Q_uIFNkK9xpcg5fatgqFJQVRPJbTDqVFx5crMdu6HEdq6egaUS34qET8ROtrJxIe_e6eoRa31qW3MzjOhfM3kmhmux8Z1vhM2DlZcGJN73fStOdmsYQY4tHbUys14WbY7bnb-5koG3oEjWC07NPdvxz1KF-EE8P2zQ"
       ],
       "lang": "fa"
     },
@@ -167,7 +179,7 @@
       "url": "https://t.me/KhanAcademyy/737",
       "text": "منظره ای به یادماندنی از دانشکده جدید مکانیک\n- مقر جدید بنده در ترم ۹ -",
       "photos": [
-        "https://cdn4.telesco.pe/file/QQWl6CsCyBngqdY9YJ9nzRjwJsHDdkmqhn4hQ57Pf22G5QvcPEmjCJNKHlnzU3SVgfeztTmQVvJWz5MDXYB_lGcY7cGT6rcVy0UgQtDC69GK4fILcncgyGqqr0IZAjZ1ytq7S0Gg7JsRW7_uaBs_AmX8OrkNPjNTLTytkAM7AMzvOmzc93AQO6xrG2snEVeSC155LkDXwPFodJv8A3TC2aw4143nUFvwvNVpmPMVsCQU-TpFGVJ5Zt4lcPk4x9IniUauwCUsKxOsmluK4b0MU8obHGMTLjHrrmhCCSGwcfCeQxLHZCj4ZMXXjMu6zXJoqD7wfthgfvhaN8NGz2e-tA.jpg"
+        "https://cdn4.telesco.pe/file/mMSEqSzrr-73RRn5m2ZLjPNBK-qH0te0Y4DogBkKu2uA0j-zuZ_kg4RjIIJNXs9ICaH8LET118GJcXmcq9ScM60bDOCy8GE5P_JXLH2DuFmkO1n1mZ3Hf8kbSlDQD_xikJ4UiAgYvvqdm8Ead9axIDe16aNhcsgqI_tnOnnrpcg2C6TPYPmgBMiZoFHqVe-OHt-wHYd5LR4sIxLVc0AZvWRuUhNbT9rI0QiGO7Y7jowEi0CROZZdGSZVSSWEvmAxK1pzeuIkcZo_qLPsZFqNOpOdHhrn7f2Kj7KmpzKuIO566pGZLIIDJPWUAmIPULNDgb4kOt1_fVxHm308sYdLsQ.jpg"
       ],
       "lang": "fa"
     },
@@ -179,9 +191,9 @@
       "url": "https://t.me/KhanAcademyy/734",
       "text": "به مناسب تولد اسنپ اگر اسنپ رو باز کنید با این حرکت بسیار زیبا مواجه میشید.\nاین حرکت مشابه کاریه که اسپاتیفای اخر هر سال برای مخاطبینش انجام میده.\n\nجالبه و خیلی جای بهتر شدن داره.\n\nپ.ن:\n تو دنیاهای موازی من جاده شناس هستم 😂",
       "photos": [
-        "https://cdn4.telesco.pe/file/g8GEK3CdP52nHxdDdxaWXEAnCZzCScH7pLmm3aiMhv6Bcd5hPvIfdKbKmFhhxnoHAJS3AibDFwOtY2YL_Vny3sduMfU1OXeFD4hppzV6BMPYlirkqxd_jsYP1MFl9rq6Sck0z51xnPNF8M0DkpmoX0NhmCwCy2nIWsmCik7XqKzSkcp4dLrfJOTw4ey6UqpSEPRCE9BHY1dP_cIV_K2tDypRTasQUfs9ik358oM6nDlKsw3Lnr2_hQu6nZsBMXonmIx0LwkohRckanoXPRAVFWxFvtfWMeksi1YR_PlwgUg2f008FzfgTouzpQCYv64zMjy4VZXrKinj4heRIsHuRQ.jpg",
-        "https://cdn4.telesco.pe/file/TUYVySX3uk2lORPGiDara6jKANTeOAxpEWgWAxtO8ZgG8EENvWHbCKACpgsnDdCPxMSC0stA6XDfeH_8A6ExUrs4Kw0-90234RBSnnz5gX5jpmlvIX2p9dZDsRi3hgoOW-b9xIHEVwffoqhjBKXXG0AZ6yhVHmfDGgYoui4ltB8CErRYbGJg302GnQlBs8CCqdG4XKtB1yhE2ue_RppuaLyQtLDjQMpRnQBHF_CWWSb1YY45FpcG2N9cEsPmJJATaUKinTtN1Xb_G8N0syQP2QizFwZsf2tOQN46-uOSOiSz9VcK4Mu1wgx_-vFSC5SFdkMW0I-dMuAJRKvH-DH_MA.jpg",
-        "https://cdn4.telesco.pe/file/W203vo1ZK6rUq7TqSFPMKyYVJt9ptPsl9_poG6tYVky9Vkh0YFPCPiYcUfrdJspQXVCuSK5U2YSwQKCfMJdyJDb1uaxDnHbTsgFNXDzs7O55dlcAY_60rumbqJgfKpnCojJ3OJSdfCw8lTJBA_QDgCo1dnlB4jJ29ByzpuxnNxiMabGPt1OFslFNV41JMdgdMx8cygGo02EexpwnWDYcBNEtAwkS21Q2Ip4YWP_eY22ADhBwF91XOOoSKfO01A_s29FL2iCBLCRKpAm7KWHlvoHcmAH_yDqAiBO4YjLa0LKKopH1mL189fAemI4w4zRMdg2sDUh3smjxfKIlYVkRgg.jpg"
+        "https://cdn4.telesco.pe/file/RZTg0rZqSG0q2RSOcHMFVWXDW8L6opGCkt5xA6r6rHWIhaiWZEpapcFivJXp9VhfQpFGH-K6Xdw07tjakgLtZme2dJ-L0IrEGdcOqDN6XI4CDdXkMSgaU2nUAt0vH7ybHXuAs5t-bySujTJG-_akqys21Fau6AzAvlKx3GjcclArjlBd6oduFu5Z6AHrq5OR7Dlg85tLF-Yewg2Hz9KxKde6_n2aYjQFkUMQGOD9MESDg8tOVRljvd9pQ8EQwmsvVzesLLqRXvGTWhHOElHGC6mPI9Xuy7OqgujtuhD-_M23KXZktpNp3jEDqqda99XVfv_yewHmI5Fpst8IARY5cg.jpg",
+        "https://cdn4.telesco.pe/file/qXFRSPeBo6C7VzPDQywrM7lr9J5eszLZqltbjQYllsB4H2xGCbYS45et9U9KUnVrQWupk38TriZDmFu7SrDTBccrYfccrWF2y9ChQ30U-JDZkrQRTwdjlwfkI-NzlEly8ODQ4E4tkaZElAwYJ_IKA56456KG7bC68LqmH4LG9FX6Kv2khLfOKHcRfD2HO_4CF5mJDDZjfYNu-8nNSMASvRF4WVObMUHUqfY4lKrbGTCnIQQnPDFsiiZU_1NubklaEWhrJDS-wrJDnygTPFhJ8g9vU28ZtP5I2Mtb9wwGpr5csU_ZUnGTb5CStiQ_xZ5MVilfi-OCsrKiXcAjo1D21A.jpg",
+        "https://cdn4.telesco.pe/file/R-ZuKYebx6ep-HUb-iP44pz9-2HoeJwHNdhx6HOb2HFkHl30dpZFPiFO-Ox0s5-9BDREiOzo4xhCLrhnDqgigBUptFJMp5_mGAwcR5u8QZgzrVhPIIyCOmUL4c3m5qHNT-Os9-kTLqhaRPJR1K79oxkXs6JRuqPOBwuTLDuIHjqizWa8LDXkGwr4ov1NulWlIH7FypagIxzZXHn3-lxbbj6gx02VgpOnuLwUemsnXi8911jpdAfcGYdGVvVGVVSC3LFQ29AEYth4EzEoyDdf4lH4KYxHSjx_u0UqvlbJhJk3UQ9prHp_4L9Wie5Jga1dRy0QPNjYQTTzhsQSNP8X1A.jpg"
       ],
       "lang": "fa"
     },
@@ -195,7 +207,7 @@
       "url": "https://t.me/KhanAcademyy/733",
       "text": "دوساعت با آثار باخ برای گوش دادن در پاییز:\n\nhttps://youtu.be/Ar02aS0yZM8?si=DmqDhBDhghZe3Yw9\n\n#set",
       "photos": [
-        "https://cdn4.telesco.pe/file/DpvoU6P2ysjWcGmCmMYvXW9Gth9fUQYqNlGImtgWoeaXoruX4QiS5sq7bb7yaEQ0nv8pCoJUZsZE6GHuFtm03sYykEBtZSNbSRd9FliuusIudIYy5-7lkZxSWB7P2ajSAxUR4Y5qUlOzDRWEhKpn39Fyd8Jd5ZYTjuQTBbon9YnJofuwqaADmPd9WBHZ7HkcKc0HbwVjwSWQ6YDing12p4qmhXupSu3l4m_rH0WcrKcCvpmRELiHuv7YZBT9A4WTMyJ3tlEEpYNQTL0X3KH_tGAKHu22jbrMlp0_t126XwZxoM3SJzvD_lCNGKON3_opPjhumq1bWwzjeabbfoLJTA.jpg"
+        "https://cdn4.telesco.pe/file/hUfrnNbtTBYab9zvPj_97sHLpv52SdDO1PA_SeNnlnkSKjXMJWBAnXRrEoQdB-g8kdXGQVaicrFBRMI0RpJ6w4-4MmiPIrvUOH9TqH6SxJjuskcgDnzLEV2UcUbSSBG9UMBoO7wd-9Shs2EUv_AkHdTrESD-lML2JTLSWDbRFGk4tzhw-_wC2LBYsfEeiFpGGWB6zWerQKmT7MTYEasapeZPf3vKqq6ezHK3pHW9r3SucxhPaeNHiXKnFukaZvr6xRTsOSn58Q3GTr-6oV_Nnc5BUb1lzAM416x9Z8R1jMaMfmI4CD9PM_TEUqML6gU_1cNwYJNuo6QZfkGtBYge_g.jpg"
       ],
       "lang": "fa"
     },
@@ -210,20 +222,8 @@
       "url": "https://t.me/KhanAcademyy/732",
       "text": "اولین نکته ای که درس گرفتم این بود ‌که:\nیک تیم  متشکل از چهارنفر ادم باانگیزه و همدل با تجربه کمتر\nمیتونن خروجی خیلی بهتری از چندین و چند سنیور تک‌رو و خود رای داشته باشند\n\nهیچ چیزی بیشتر از همدلی تیمی چرخ پروژه رو جلو نمیبره.\n\nفقط یک نمونه کوچکش این بود که یک روز که ما داشتیم دونفره باگ حل میکردیم\nبقیه اعضای تیم میتونستند برند خونه و استراحت کنند\n\nولی موندند توی شرکت و گفتند همه یک تیم هستیم و میمونیم .\nاین مهمترین درسی بود که هر روز تکرارش میکنم.(این هنر یک مدیره که بتونه افراد تیمش رو کنارهم همدل کنه و منافع رو هم راستا کنه)\n\nیک تیم همدل میتونه هر قله ای رو فتح کنه.\n\nواقعا یاد تیم Vanguard مون بخیر❤️\n\n#راوین #نوساز",
       "photos": [
-        "https://cdn4.telesco.pe/file/FSzweRQ41PC--jkIQLn85qlzyTTZolw3l2XKW2DMSgU9qC8RaAA-xV4JSS-jA2toQgWwi3QhDJOYxUvkhlUq9FVg4GBBYbrcaNk3fIYxnnoiRxCv4KETZgTqBmQ7HqLRQ5z9FuVURGOKiyLgjX-f0S8slWscpRH_M3amtF480PE1G6iXPFFov7onC-_XQZquiq9IFiznwy79GScA-y0DyBl39B5LCvax4h2Y5JglZZNyaQfW1IRDpldLZCqfEvkPTBI_b06EdtPEHw52SQS3aRCqYBzHY52eOFj6YHWWh8rllBqjqmv3zQezanucBnUE_1pGabpFZb4TbuXG42MD4w.jpg"
+        "https://cdn4.telesco.pe/file/IhGtXR-54uaKCaicyOPes5zw22eCwtHnp2Wc5QF3ks6svLkYb1onL173FUPI9f92f_cQPuClnDKemG2uGN1fGU4up2iUN10WNsDYte7jL7SpT-RXUX4uxTLmASfH6Dy5ap0BZ3nD806qkV7mBGBV1yC6Op9wNXJyGkmBYBQ24rdGOj_xkweaKKrSPZhSAC7tDjs_ohzt-botemAYHsooG-OgKpTWAvGbfDRgwMpyUHvW73OUwRJixdBCymf1zbKnC0TTZEtE6_u7njiXv3nIWRi7f-ixGawH6JRqzWAYkrGFcjWYt0wAKFdw52cCGpn-C6CEZoqzvPvhbMkd6U0J1g.jpg"
       ],
-      "lang": "fa"
-    },
-    {
-      "id": 731,
-      "date": "2026-11-07T18:58:32.000Z",
-      "title": "سال پیش در چنین روزی راوین به عنوان اولین دستیار هوشمند حوزه شهرداری رونمایی شد.",
-      "tags": [
-        "راوین"
-      ],
-      "url": "https://t.me/KhanAcademyy/731",
-      "text": "سال پیش در چنین روزی راوین به عنوان اولین دستیار هوشمند حوزه شهرداری رونمایی شد.\n\nخیلی فکر کردم چی بگم\nتا اینکه یادم اومد وقتی داشتم واسه کنکور کارشناسی درس میخوندم(۱۸ سالگی)\nبرنامه ریزیم این بود که در حین کارشناسی حتما حتما توی حوزه خودم برم سرکار.\n\nترم یک که خواجه نصیر بودم بواسطه راهنمايي های تی ای های درجه یکمون(مثل اقای معرفت)\nخیلی انگیزه گرفتم برم سرکار.\n\nترم ۳ من رفتم سرکار ✅\nاونجا هدف گذاشتم که تا اخر کارشناسی میخوام یک محصولی بسازم که واقعا بتونه مشکلی رو حل کنه .\n\nتا اینکه ترم ۷ راوین رونمایی شد و ...\n\n  از زحمات همه دوستان متشکرم ❤️\n\nدر ادامه بیشتر راجب راوین توی این کانال صحبت میکنم🤝\n\n#راوین",
-      "photos": [],
       "lang": "fa"
     }
   ]
